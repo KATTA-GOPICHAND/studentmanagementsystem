@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 2120" width="1900" height="2120" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11 z" fill="#334155"/>
+  </marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<rect width="1900" height="2120" fill="#ffffff"/>
+<rect x="790" y="40" width="220" height="56" rx="28" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="900" y="74.3" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Start</text>
+<path d="M900 96 V140" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="720" y="140" width="360" height="56" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="173.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Open Website (Home Page)</text>
+<path d="M900 196 V240" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="720" y="240" width="360" height="56" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="273.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Login / Sign Up</text>
+<path d="M900 296 V330" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polygon points="900,330 1030,395 900,460 770,395" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="900" y="400.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Login Valid?</text>
+<path d="M770 395 H420 V490" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="573" y="369" width="44" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="595" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">No</text>
+<rect x="240" y="490" width="360" height="56" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2" filter="url(#shadow)"/>
+<text x="420" y="523.6" text-anchor="middle" font-size="16" font-weight="700" fill="#7f1d1d">Show Error / Try Again</text>
+<path d="M240 518 H160 V268 H720" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M900 460 V520" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="908" y="477" width="44" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="930" y="494" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Yes</text>
+<rect x="700" y="520" width="400" height="56" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="554.3" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Role-Based Dashboard</text>
+<path d="M900 576 V610" fill="none" stroke="#334155" stroke-width="2.2"/>
+<path d="M280 610 H1480" fill="none" stroke="#334155" stroke-width="2.2"/>
+<path d="M280 610 V640" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M680 610 V640" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M1080 610 V640" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M1480 610 V640" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="640" width="370" height="56" rx="28" fill="#2563eb" stroke="#2563eb" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="280" y="674.65" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Admin</text>
+<path d="M280 696 V725" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="725" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="758.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Manage Students</text>
+<path d="M280 781 V811" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="811" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="844.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Manage Teachers</text>
+<path d="M280 867 V897" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="897" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="930.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Classes &amp; Subjects</text>
+<path d="M280 953 V983" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="983" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1016.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Attendance</text>
+<path d="M280 1039 V1069" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="1069" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1102.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Fees</text>
+<path d="M280 1125 V1155" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="1155" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1188.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Exams &amp; Results</text>
+<path d="M280 1211 V1241" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="1241" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1274.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Generate Reports</text>
+<path d="M280 1297 V1327" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="1327" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1360.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Manage Notices</text>
+<path d="M280 1383 V1413" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="95" y="1413" width="370" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="280" y="1446.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Reports</text>
+<path d="M280 1469 V1480" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<rect x="495" y="640" width="370" height="56" rx="28" fill="#16a34a" stroke="#16a34a" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="680" y="674.65" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Teacher</text>
+<path d="M680 696 V725" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="725" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="758.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Classes</text>
+<path d="M680 781 V811" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="811" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="844.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Mark Attendance</text>
+<path d="M680 867 V897" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="897" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="930.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Enter Marks</text>
+<path d="M680 953 V983" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="983" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="1016.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Upload Assignments</text>
+<path d="M680 1039 V1069" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="1069" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="1102.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Publish Notices</text>
+<path d="M680 1125 V1155" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="495" y="1155" width="370" height="56" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+<text x="680" y="1188.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Save Data</text>
+<path d="M680 1211 V1480" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+<rect x="895" y="640" width="370" height="56" rx="28" fill="#7c3aed" stroke="#7c3aed" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="1080" y="674.65" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Student</text>
+<path d="M1080 696 V725" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="725" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="758.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Profile</text>
+<path d="M1080 781 V811" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="811" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="844.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Check Attendance</text>
+<path d="M1080 867 V897" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="897" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="930.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Timetable</text>
+<path d="M1080 953 V983" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="983" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="1016.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Check Marks &amp; Results</text>
+<path d="M1080 1039 V1069" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="1069" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="1102.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Fee Details</text>
+<path d="M1080 1125 V1155" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="1155" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="1188.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Access Assignments</text>
+<path d="M1080 1211 V1241" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="895" y="1241" width="370" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2" filter="url(#shadow)"/>
+<text x="1080" y="1274.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Details</text>
+<path d="M1080 1297 V1480" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<rect x="1295" y="640" width="370" height="56" rx="28" fill="#db2777" stroke="#db2777" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="1480" y="674.65" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Parent</text>
+<path d="M1480 696 V725" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="725" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="758.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Child Profile</text>
+<path d="M1480 781 V811" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="811" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="844.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Monitor Attendance</text>
+<path d="M1480 867 V897" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="897" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="930.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Check Results</text>
+<path d="M1480 953 V983" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="983" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="1016.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">View Fee Status</text>
+<path d="M1480 1039 V1069" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="1069" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="1102.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Read Notices</text>
+<path d="M1480 1125 V1155" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1295" y="1155" width="370" height="56" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" filter="url(#shadow)"/>
+<text x="1480" y="1188.25" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Get Information</text>
+<path d="M1480 1211 V1480" fill="none" stroke="#db2777" stroke-width="2.2"/>
+<path d="M280 1480 H1480" fill="none" stroke="#334155" stroke-width="2.2"/>
+<path d="M900 1480 V1540" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M690 1558 A210 18 0 0 1 1110 1558 L1110 1642 A210 18 0 0 1 690 1642 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.4" filter="url(#shadow)"/>
+<path d="M690 1558 A210 18 0 0 0 1110 1558" fill="none" stroke="#0284c7" stroke-width="2.4"/>
+<path d="M690 1642 A210 18 0 0 0 1110 1642" fill="none" stroke="#0284c7" stroke-width="2"/>
+<text x="900" y="1595" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">Database</text>
+<text x="900" y="1617" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">(Store / Retrieve Information)</text>
+<path d="M900 1660 V1710" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polygon points="900,1725 1070,1790 900,1855 730,1790" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="900" y="1794.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Continue Using Website?</text>
+<path d="M1070 1790 H1810 V548 H1100" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1100" y="528" width="44" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1122" y="545" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Yes</text>
+<path d="M900 1855 V1910" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="923" y="1872" width="44" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="945" y="1889" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">No</text>
+<rect x="770" y="1910" width="260" height="52" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="1941.95" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Logout</text>
+<path d="M900 1962 V2010" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="790" y="2010" width="220" height="56" rx="28" fill="#0f172a" stroke="#0f172a" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="900" y="2044.3" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">End</text>
+</svg>

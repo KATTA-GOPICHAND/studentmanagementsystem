@@ -1,69 +1,70 @@
-﻿import { NavLink, Outlet, useNavigate } from 'react-router-dom';
-import {
-  LayoutDashboard, Users, GraduationCap, BookOpen, CalendarCheck,
-  UserCircle, LogOut, School, Menu, X
-} from 'lucide-react';
+﻿import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { School, Menu, X, LogOut, LayoutDashboard, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
 import { useAuth } from '../context/useAuth';
-
-const adminLinks = [
-  { to: '/admin', label: 'Dashboard', icon: LayoutDashboard, end: true },
-  { to: '/admin/students', label: 'Students', icon: Users },
-  { to: '/admin/teachers', label: 'Teachers', icon: GraduationCap },
-  { to: '/admin/courses', label: 'Courses', icon: BookOpen },
-  { to: '/admin/attendance', label: 'Attendance', icon: CalendarCheck },
-  { to: '/profile', label: 'My Profile', icon: UserCircle },
-];
-
-const studentLinks = [
-  { to: '/student', label: 'Dashboard', icon: LayoutDashboard, end: true },
-  { to: '/profile', label: 'My Profile', icon: UserCircle },
-];
+import { ROLE_NAV, ROLE_LABELS } from '../utils/navigation';
+import { ADMIN_NAME } from '../utils/storage';
+import Modal from './Modal';
 
 export default function Layout() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
   const [open, setOpen] = useState(false);
-  const links = user?.role === 'admin' ? adminLinks : studentLinks;
+  const [confirmLogout, setConfirmLogout] = useState(false);
 
-  const handleLogout = () => {
+  const role = user?.role;
+  const items = ROLE_NAV[role] || [];
+  const activeModule = items.find((item) => location.pathname === `/${role}/${item.key}`);
+
+  const handleNo = () => {
+    setConfirmLogout(false);
     logout();
-    navigate('/login');
+    navigate('/end');
   };
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell role-${role}`}>
       <aside className={`sidebar ${open ? 'open' : ''}`}>
         <div className="brand">
-          <div className="brand-icon"><School size={26} /></div>
+          <div className="brand-icon"><School size={24} /></div>
           <div>
-            <div className="brand-title">EduManage</div>
-            <div className="brand-sub">Student Management</div>
+            <div className="brand-title">Student Management</div>
+            <div className="brand-sub">{ROLE_LABELS[role]} Panel</div>
           </div>
         </div>
         <nav className="nav">
-          {links.map(({ to, label, icon: Icon, end }) => (
+          <NavLink
+            to={`/${role}`}
+            end
+            className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+            onClick={() => setOpen(false)}
+          >
+            <LayoutDashboard size={19} />
+            <span>Role-Based Dashboard</span>
+          </NavLink>
+          <div className="nav-divider" />
+          {items.map(({ key, label }) => (
             <NavLink
-              key={to}
-              to={to}
-              end={end}
+              key={key}
+              to={`/${role}/${key}`}
               className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
               onClick={() => setOpen(false)}
             >
-              <Icon size={20} />
+              <span className="nav-dot" />
               <span>{label}</span>
             </NavLink>
           ))}
         </nav>
         <div className="sidebar-footer">
           <div className="user-chip">
-            <div className="avatar">{user?.name?.charAt(0)?.toUpperCase() || 'U'}</div>
+            <div className="avatar">{role === 'admin' ? <ShieldCheck size={20} /> : user?.name?.charAt(0)?.toUpperCase() || 'U'}</div>
             <div className="user-chip-info">
-              <div className="user-chip-name">{user?.name}</div>
-              <div className="user-chip-role">{user?.role}</div>
+              <div className="user-chip-name">{role === 'admin' ? ADMIN_NAME : user?.name}</div>
+              <div className="user-chip-role">{ROLE_LABELS[role]}</div>
             </div>
           </div>
-          <button className="btn-logout" onClick={handleLogout}>
+          <button className="btn-logout" onClick={() => setConfirmLogout(true)}>
             <LogOut size={18} />
             <span>Logout</span>
           </button>
@@ -78,18 +79,32 @@ export default function Layout() {
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
           <div className="topbar-left">
-            <h2 className="topbar-title">Welcome back, {user?.name?.split(' ')[0]} 👋</h2>
-            <p className="topbar-sub">{user?.role === 'admin' ? 'Manage your institution with confidence.' : 'Track your courses, attendance, and results.'}</p>
+            <h2 className="topbar-title">
+              {role === 'admin' && !activeModule ? `Welcome, ${ADMIN_NAME}` : activeModule ? activeModule.label : 'Role-Based Dashboard'}
+            </h2>
+            <p className="topbar-sub">{ROLE_LABELS[role]}</p>
           </div>
           <div className="topbar-right">
-            <div className="role-pill">{user?.role === 'admin' ? 'Administrator' : 'Student'}</div>
-            <div className="avatar avatar-sm">{user?.name?.charAt(0)?.toUpperCase() || 'U'}</div>
+            <div className="role-pill">{ROLE_LABELS[role]}</div>
+            {role === 'admin' && <span className="topbar-user-name">{ADMIN_NAME}</span>}
+            <div className={`avatar avatar-sm ${role === 'admin' ? 'admin-icon' : ''}`}>
+              {role === 'admin' ? <ShieldCheck size={18} /> : user?.name?.charAt(0)?.toUpperCase() || 'U'}
+            </div>
           </div>
         </header>
         <main className="page-content">
           <Outlet />
         </main>
       </div>
+
+      {confirmLogout && (
+        <Modal title="Continue Using Website?" onClose={() => setConfirmLogout(false)}>
+          <div className="form-actions">
+            <button className="btn-secondary" onClick={() => setConfirmLogout(false)}>Yes</button>
+            <button className="btn-danger" onClick={handleNo}>No</button>
+          </div>
+        </Modal>
+      )}
     </div>
   );
 }

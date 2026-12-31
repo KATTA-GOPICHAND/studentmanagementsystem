@@ -1,21 +1,38 @@
-﻿import { Navigate, Route, Routes } from 'react-router-dom';
+﻿import { Link, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider } from './context/AuthProvider';
 import { useAuth } from './context/useAuth';
 import { ProtectedRoute, PublicOnlyRoute } from './components/ProtectedRoute';
 import Layout from './components/Layout';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
-import Students from './pages/Students';
-import Teachers from './pages/Teachers';
-import Courses from './pages/Courses';
-import Attendance from './pages/Attendance';
-import StudentDashboard from './pages/StudentDashboard';
-import StudentProfile from './pages/StudentProfile';
+import ModulePage from './pages/ModulePage';
 
 function HomeRedirect() {
   const { user } = useAuth();
   if (!user) return <Navigate to="/login" replace />;
-  return <Navigate to={user.role === 'admin' ? '/admin' : '/student'} replace />;
+  return <Navigate to={`/${user.role}`} replace />;
+}
+
+function End() {
+  return (
+    <div className="auth-page end-page">
+      <div className="auth-card end-card">
+        <h1 className="auth-title">End</h1>
+        <Link className="btn-primary" to="/login">Open Website (Home Page)</Link>
+      </div>
+    </div>
+  );
+}
+
+function RoleRoutes({ role }) {
+  return (
+    <Route element={<ProtectedRoute roles={[role]} />}>
+      <Route element={<Layout />}>
+        <Route path={`/${role}`} element={<Dashboard />} />
+        <Route path={`/${role}/:module`} element={<ModulePage />} />
+      </Route>
+    </Route>
+  );
 }
 
 export default function App() {
@@ -24,30 +41,12 @@ export default function App() {
       <Routes>
         <Route element={<PublicOnlyRoute />}>
           <Route path="/login" element={<Login />} />
+          <Route path="/end" element={<End />} />
         </Route>
-
-        <Route element={<ProtectedRoute roles={['admin']} />}>
-          <Route element={<Layout />}>
-            <Route path="/admin" element={<Dashboard />} />
-            <Route path="/admin/students" element={<Students />} />
-            <Route path="/admin/teachers" element={<Teachers />} />
-            <Route path="/admin/courses" element={<Courses />} />
-            <Route path="/admin/attendance" element={<Attendance />} />
-          </Route>
-        </Route>
-
-        <Route element={<ProtectedRoute roles={['student']} />}>
-          <Route element={<Layout />}>
-            <Route path="/student" element={<StudentDashboard />} />
-          </Route>
-        </Route>
-
-        <Route element={<ProtectedRoute roles={['admin', 'student']} />}>
-          <Route element={<Layout />}>
-            <Route path="/profile" element={<StudentProfile />} />
-          </Route>
-        </Route>
-
+        {RoleRoutes({ role: 'admin' })}
+        {RoleRoutes({ role: 'teacher' })}
+        {RoleRoutes({ role: 'student' })}
+        {RoleRoutes({ role: 'parent' })}
         <Route path="/" element={<HomeRedirect />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

@@ -2,7 +2,7 @@
 import { Plus, Search, Pencil, Trash2, Users, X } from 'lucide-react';
 import Modal from '../components/Modal';
 import EmptyState from '../components/EmptyState';
-import { STORAGE_KEYS, getList, setList, addItem, updateItem, deleteItem, uid } from '../utils/storage';
+import { STORAGE_KEYS, getList, setList, addItem, updateItem, deleteItem, uid, STUDENT_PASSWORD } from '../utils/storage';
 
 const emptyForm = { name: '', email: '', phone: '', gender: 'Male', dob: '', course: '', year: '1st Year', address: '', status: 'Active' };
 
@@ -57,7 +57,7 @@ export default function Students() {
       setStudents(addItem(STORAGE_KEYS.students, { ...form, id }));
       setList(STORAGE_KEYS.users, [...users, {
         id: uid('U'), name: form.name, email: form.email,
-        password: 'student123', role: 'student', studentId: id,
+        password: STUDENT_PASSWORD, role: 'student', studentId: id,
       }]);
     }
     setModalOpen(false);
